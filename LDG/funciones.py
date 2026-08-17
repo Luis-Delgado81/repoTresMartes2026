@@ -15,6 +15,7 @@ def registrar_grupo(nombre_grupo, numero_integrantes):
 #funcion para evaluar grupo
 
 def evaluar_grupo(integrantes, notas_eficiencia, notas_estabilidad, notas_modelo):
+
     promedio_eficiencia = sum(notas_eficiencia) / len(notas_eficiencia)
 
     promedio_estabilidad = sum(notas_estabilidad) / len(notas_estabilidad)
@@ -23,4 +24,6 @@ def evaluar_grupo(integrantes, notas_eficiencia, notas_estabilidad, notas_modelo
 
     nota_final = 0.8 * promedio_estabilidad + 0.1 * promedio_eficiencia + 0.1 * promedio_modelo
 
-    return nota_final
+    visualizacion = f"Promedio Eficiencia: {promedio_eficiencia:.2f}\nPromedio Estabilidad: {promedio_estabilidad:.2f}\nPromedio Modelo: {promedio_modelo:.2f}\nNota Final: {nota_final:.2f}"
+
+    return visualizacion
